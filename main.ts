@@ -38,6 +38,10 @@
 //   ("cooler-than-expected CPI") and the close commits ABOVE the wall
 //   ($52,000, "straight through"), so price, catalyst and direction all
 //   point the same way with no hedge.
+//
+// Verified 10 Dec 2026 ~08:22 WIB: two local runs byte-identical
+// (entry.txt sha256 9862a635ba649e2839be0aa73c02a2ba32fd3058f5ed80eba5d311acee1891f3),
+// entry 145 characters, one sentence, exact price $52,000 — inside the 1-160 gate.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
